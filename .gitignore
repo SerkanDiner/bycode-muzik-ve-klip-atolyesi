@@ -1,0 +1,22 @@
+# Büyük müzik girdileri, miksler ve bitmiş video çıktıları yerel arşivde kalır.
+*.mp3
+*.mpeg
+*.wav
+*.flac
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini

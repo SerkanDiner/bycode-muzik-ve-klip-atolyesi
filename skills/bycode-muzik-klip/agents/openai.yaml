@@ -1,0 +1,4 @@
+interface:
+  display_name: "By Code · Müzik ve Klip"
+  short_description: "Kodla beste, vokale eşzamanlı söz ve hareketli Shorts"
+  default_prompt: "$bycode-muzik-klip ile bu şarkının nakaratından vokalle parlayan sözler ve dikey kapak içeren 30 saniyelik hareketli bir Shorts hazırla."

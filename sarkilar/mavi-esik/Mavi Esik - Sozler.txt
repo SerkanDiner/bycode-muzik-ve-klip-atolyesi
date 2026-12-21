@@ -1,0 +1,59 @@
+﻿MAVİ EŞİK
+Türkçe sözler ve okuma rehberi
+12/8 • Dakikada 96 ana vuruş • Vokal aralığı Re3–Re4
+Her ölçü dört ana vuruş: BİR-ki-üç, İKİ-ki-üç, ÜÇ-ki-üç, DÖRT-ki-üç.
+Rehberdeki yumuşak sesin her yeni notası bir heceyi gösterir.
+İlk sözden önceki dört tık tempoyu verir. İki dosyanın zamanları aynıdır.
+Soldaki zaman ilk hecen, sağdaki zaman sesi bırakıp nefes alacağın an.
+Nakaratta ‘bir’ kısa, ‘-dım’ uzun. İkinci ‘bir adım’ aynı ezgiyle gelir.
+
+0:00,00   Giriş
+(Enstrümantal)
+
+0:10,00   BIRINCI KITA
+0:10,00    Saat altı, ev sessiz.                  0:14,32  [nefes]
+0:15,21    İki fincan yan yana.                   0:19,32  [nefes]
+0:20,00    Seninkinin kulpu kırık.                0:24,32  [nefes]
+0:25,21    Elim gitti, bıraktım.                  0:29,32  [nefes]
+
+0:30,00   Ön nakarat
+0:30,00    Anahtar avcumda ılık.                  0:34,32  [nefes]
+0:35,00    Çektim kapıyı usulca.                  0:39,06  [nefes]
+
+0:40,00   Nakarat
+0:40,00    Bir adım, bir adım.                    0:44,38  [nefes]
+0:45,00    Mavi eşiği aştım.                      0:49,32  [nefes]
+0:50,00    Bir adım, bir adım.                    0:54,38  [nefes]
+0:55,00    Bu sabah bana kaldı.                   0:59,38  [nefes]
+
+1:00,00   Ara saz
+(Enstrümantal)
+
+1:10,00   İKINCI KITA
+1:10,00    Köşede bir çay ocağı.                  1:14,32  [nefes]
+1:15,21    İki çay dedim yine.                    1:19,32  [nefes]
+1:20,00    Sonra döndüm, “Biri kalsın.”           1:24,32  [nefes]
+1:25,00    Bir sandalye çektim cama.              1:29,32  [nefes]
+
+1:30,00   Ön nakarat
+1:30,00    İlk yudum dilimi yaktı.                1:34,32  [nefes]
+1:35,00    Çocuk gibi güldüm orda.                1:39,06  [nefes]
+
+1:40,00   Nakarat
+1:40,00    Bir adım, bir adım.                    1:44,38  [nefes]
+1:45,00    Mavi eşiği aştım.                      1:49,32  [nefes]
+1:50,00    Bir adım, bir adım.                    1:54,38  [nefes]
+1:55,00    Bu sabah bana kaldı.                   1:59,38  [nefes]
+
+2:00,00   Köprü
+2:00,00    Bir iz kaldı avcumda.                  2:04,06  [nefes]
+2:05,00    Açtım elimi, geçti.                    2:08,75  [nefes]
+
+2:10,00   Son nakarat
+2:10,00    Bir adım, bir adım.                    2:14,38  [nefes]
+2:15,00    Mavi eşiği aştım.                      2:19,32  [nefes]
+2:20,00    Bir adım, bir adım.                    2:24,38  [nefes]
+2:25,00    Bu sabah bana kaldı.                   2:29,38  [nefes]
+
+2:30,00   ÇIKIŞ
+(Enstrümantal)
