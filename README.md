@@ -8,6 +8,15 @@ Bir şarkının koddan ekrana nasıl geldiğini iki Türkçe örnekle inceleyin.
 | Kodla sentezlenen 12/8 beste, ayrı bir vidIQ vokalli yorum, altı hareketli çizim | Kodla düzenlenen arabesk altyapı, söz zamanlamaları, beş resimden sekiz kamera planı |
 | [Mavi Eşik üretim rehberi](sarkilar/mavi-esik/README.md) | [Sensiz Zindan üretim rehberi](sarkilar/sensiz-zindan/README.md) |
 
+## Yeni şarkılar için dört üretim katmanı
+
+1. **Beste ve aranjman.** Python ile sözleri, melodiyi ve eşliği kurun. Davul, bas, armoni ve ana enstrümanı aynı anda başlayan ayrı WAV dosyaları olarak teslim edin.
+2. **Vokal kaydı ve icra.** Ardour'da vokali kaydedin veya kullanım izni olan kuru vokali içeri alın. Seçtiğiniz ana performansı, çift vokalleri ve armonileri ayrı kanallarda saklayın.
+3. **Miks ve yerel master.** Ardour'da kanalları dengeleyin. Stereo miks, enstrümantal ve yerel master adayını dışa aktarın. FFmpeg ve ffprobe ile teslim dosyasının seviyesini ve biçimini kontrol edin.
+4. **Suno ile son dinleme.** Bu aşamayı üstlenen prodüktör Suno Pro kullanır. Yüklediğiniz kayıtta Remaster → Subtle sunuluyorsa bir aday üretin. Yerel master ile aynı ses yüksekliğinde dinleyip sözleri, vokal karakterini ve enstrümanları en iyi aktaran sürümü seçin.
+
+Kurulum bağlantıları, kayıt ekipmanı ve her katmanın teslim ölçütleri için [müzik üretim gereksinimlerine](URETIM-GEREKSINIMLERI.md) bakın.
+
 ## İlk deneme
 
 Komutlar Windows PowerShell içindir. Python 3.10 veya üstü gerekir. Proje klasöründe aşağıdaki komutlarla bağımlılıkları kurup **Mavi Eşik demosunu** üretebilirsiniz. Son komut stereo WAV’ı betiğin yanına yazar. Masaüstü arşivinde bu WAV’ın hazır bir kopyası da vardır.
